@@ -18,7 +18,9 @@ permissions:
 
 jobs:
   release:
-    uses: dave-atx/nnw-theme/.github/workflows/theme-release.yml@v2
+    uses: dave-atx/nnw-theme/.github/workflows/theme-release.yml@c487938459c023e7cad353ece5d66e4b595054ce # v2.8.1
     with:
       tag: ${{ inputs.tag }}
       notes: ${{ inputs.notes }}
+      # The called workflow checks out its setup action at tool-ref; keep it equal to the SHA in uses.
+      tool-ref: c487938459c023e7cad353ece5d66e4b595054ce # v2.8.1
