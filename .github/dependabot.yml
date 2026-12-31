@@ -1,0 +1,11 @@
+# Weekly update pull requests for the pinned actions and nnw-theme reusable workflows in
+# .github/workflows/. Dependabot waits 7 days after a release before it proposes it.
+# An update to a dave-atx/nnw-theme SHA must also change the tool-ref beside it.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7

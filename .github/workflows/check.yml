@@ -11,4 +11,7 @@ permissions:
 
 jobs:
   check:
-    uses: dave-atx/nnw-theme/.github/workflows/theme-check.yml@v2
+    uses: dave-atx/nnw-theme/.github/workflows/theme-check.yml@c487938459c023e7cad353ece5d66e4b595054ce # v2.8.1
+    with:
+      # The called workflow checks out its setup action at tool-ref; keep it equal to the SHA in uses.
+      tool-ref: c487938459c023e7cad353ece5d66e4b595054ce # v2.8.1

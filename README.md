@@ -4,6 +4,8 @@
 A NetNewsWire theme by [Benjamin Meadows](https://thebenmeadows.com/).
 <!-- nnw-theme-identity:end -->
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mdws-org/nnw-prayer-book/badge)](https://scorecard.dev/viewer/?uri=github.com/mdws-org/nnw-prayer-book)
+
 The design is taken from [OrthodoxPrayers.net](https://orthodoxprayers.net/), a prayer book for the browser: EB Garamond, a parchment page by day and a vigil page by night, red for every link and label, justified and hyphenated text, and a red capital that drops two lines at the start of each article with the rest of the opening word run in beside it in small capitals.
 
 ![Prayer Book on the Mac](screenshots/theme-preview.png)
